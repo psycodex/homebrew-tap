@@ -1,6 +1,6 @@
 cask "kshan" do
-  version "1.2.0"
-  sha256 "f3a82a7d05204ee09a3d31292e17b751d7d9f44e94f8e69b8f0a065124722333"
+  version "1.3.0"
+  sha256 "3ab218af9b25550cce89ef4c9841bff5998ffd98e1af335464ff40d92b42d401"
 
   url "https://storage.googleapis.com/kshan-downloads/releases/#{version}/macos/Kshan-#{version}.dmg"
   name "Kshan"
@@ -28,9 +28,4 @@ cask "kshan" do
     "~/Library/Preferences/group.io.kshan.firebase.plist",
     "~/Library/Preferences/io.kshan.plist",
   ]
-
-  caveats <<~EOS
-    Kshan is not notarized yet, so macOS blocks it on first launch. Allow it once
-    under System Settings > Privacy & Security > Open Anyway.
-  EOS
 end
