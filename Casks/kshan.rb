@@ -1,6 +1,6 @@
 cask "kshan" do
-  version "1.3.2"
-  sha256 "28cb3f4fba3fa74ad4237bcfdcce50b3e76c67f036ef752086c64afcceb1efd3"
+  version "1.4.0"
+  sha256 "32e7b3f718fa642955cde14fa8bb3e753d99ae1ff7622b5c3036d1adb76c3b13"
 
   url "https://storage.googleapis.com/kshan-downloads/releases/#{version}/macos/Kshan-#{version}.dmg"
   name "Kshan"
